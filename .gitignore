@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.db
+*.csv
+!backend/database/disease_symptom.csv
+!backend/database/doctor_dataset.csv
